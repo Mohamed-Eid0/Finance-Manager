@@ -1,0 +1,10 @@
+[
+  {
+    "id": "recurring-1",
+    "user_id": "demo-uid-0001",
+    "description": "sdfg",
+    "amount": "152",
+    "period": "daily",
+    "last_applied": ""
+  }
+]

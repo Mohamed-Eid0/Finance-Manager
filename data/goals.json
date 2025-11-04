@@ -1,0 +1,18 @@
+[
+  {
+    "id": "goal-1",
+    "user_id": "demo-uid-0001",
+    "name": "Emergency Fund",
+    "target": "1000.00",
+    "saved": "150.00",
+    "due": ""
+  },
+  {
+    "id": "goal-2",
+    "user_id": "demo-uid-0001",
+    "name": "mod",
+    "target": "1522",
+    "saved": "0",
+    "due": ""
+  }
+]

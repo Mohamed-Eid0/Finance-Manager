@@ -1,0 +1,7 @@
+transaction_id,user_id,type,amount,category,date,description,payment_method
+TXN0001,demo-uid-0001,income,3000.00,Salary,2025-09-01,Monthly salary,Bank
+TXN0002,demo-uid-0001,expense,50.00,Food,2025-09-02,Lunch,Cash
+TXN0003,demo-uid-0001,expense,20.00,Transport,2025-09-03,Taxi,Cash
+TXN0004,demo-uid-0001,expense,100.00,Shopping,2025-10-05,Shoes,Card
+TXN0005,demo-uid-0001,income,1523,sa,2025-11-04,,sd
+TXN0006,demo-uid-0001,income,15,sa,2025-11-04,,Cash
